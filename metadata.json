@@ -1,0 +1,6 @@
+{
+  "name": "PathPilot AI",
+  "description": "Your Personal Career Companion — an AI-powered Career Operating System guiding students from career discovery to internships and jobs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
